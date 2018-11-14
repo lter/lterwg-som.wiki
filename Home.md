@@ -1,3 +1,6 @@
-Welcome to the lterwg-som wiki!
+# Welcome to the lterwg-som wiki!
 
-key file version 2 wishlist:
+## key file version 2 wish list:
+* project id detail in the hmgzd notes
+* units for variables such as clay content, which can be decimal fraction or percent fraction
+* 
