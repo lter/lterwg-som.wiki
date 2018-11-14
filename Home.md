@@ -1,9 +1,17 @@
-# Welcome to the lterwg-som wiki!
+## the lterwg-som wiki
 
-## key file version 2 wish list:
-* project id detail in the hmgzd notes
+### key file version 2 wish list:
+* project id detail in the hmgzd notes [see also](/lter/lterwg-som/issues/35)
 * units for variables such as clay content, which can be decimal fraction or percent fraction
-* soc #12
-* [#12](/lter/lterwg-som/issues/12)
-* [#12](/lter/lterwg-som/issues/12)
-* [#12](../../issues/12)
+* [resolve soc vs. c_tot - issue #12](/lter/lterwg-som/issues/12)
+* [date conversion - issue #40](/lter/lterwg-som/issues/40)
+* experiment and treatment levels to homog output - issues #13, #35]
+  + [issue #13](/lter/lterwg-som/issues/13)
+  + [issue #35](/lter/lterwg-som/issues/35)
+* elevate quality control:
+  + non-decimal degrees in lat-lon [see also](/lter/lterwg-som/issues/34)
+  + strings and weird characters [see also](/lter/lterwg-som/issues/34)
+  + force numerical data types where expected [see also](/lter/lterwg-som/issues/34)
+  + future has_experiments exist input in location tab cannot be null
+  + control ID in location tab must not be null IF has_experiments exist
+
