@@ -5,7 +5,7 @@
 * units for variables such as clay content, which can be decimal fraction or percent fraction
 * [resolve soc vs. c_tot - issue #12](/lter/lterwg-som/issues/12)
 * [date conversion - issue #40](/lter/lterwg-som/issues/40)
-* experiment and treatment levels to homog output - issues #13, #35]
+* experiment and treatment levels to homog output - issues #13, #35
   + [issue #13](/lter/lterwg-som/issues/13)
   + [issue #35](/lter/lterwg-som/issues/35)
 * elevate quality control:
