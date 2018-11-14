@@ -4,3 +4,5 @@
 * project id detail in the hmgzd notes
 * units for variables such as clay content, which can be decimal fraction or percent fraction
 * soc #12
+* [#12](/lter/lterwg-som/issues/1)
+* [#12](/lter/lterwg-som/issues/)
