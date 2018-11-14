@@ -6,3 +6,4 @@
 * soc #12
 * [#12](/lter/lterwg-som/issues/1)
 * [#12](/lter/lterwg-som/issues/)
+* ../../issues/12
