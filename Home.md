@@ -5,11 +5,9 @@
 * units for variables such as clay content, which can be decimal fraction or percent fraction
 * [resolve soc vs. c_tot - issue #12](/lter/lterwg-som/issues/12)
 * [date conversion - issue #40](/lter/lterwg-som/issues/40)
-* experiment and treatment levels to homog output - issues #13, #35
-  + [issue #13](/lter/lterwg-som/issues/13)
-  + [issue #35](/lter/lterwg-som/issues/35)
+* [experiment and treatment levels to homog output - issues #13](/lter/lterwg-som/issues/13)
 * elevate quality control:
-  + non-decimal degrees in lat-lon [see also](/lter/lterwg-som/issues/34)
+  + [non-decimal degrees in lat-lon](/lter/lterwg-som/issues/35) [see also issue #34](/lter/lterwg-som/issues/34)
   + strings and weird characters [see also](/lter/lterwg-som/issues/34)
   + force numerical data types where expected [see also](/lter/lterwg-som/issues/34)
   + future has_experiments exist input in location tab cannot be null
