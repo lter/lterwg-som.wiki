@@ -13,3 +13,6 @@
   + future has_experiments exist input in location tab cannot be null
   + control ID in location tab must not be null IF has_experiments exist
 
+#### processing notes:
+* add a sleep step before each iteration of touching a google file to help reduce errors
+* take a snapshot of the Google Drive before each batch step (Julien will check with Nick)
