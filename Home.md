@@ -24,8 +24,10 @@
 * take a snapshot of the Google Drive before each batch step (Julien will check with Nick)
 * general workflow:
   1. back up Google Drive: snapshot 0
-  2. batch update key files to version 2 format
-  3. edit each key file
-  4. back up Google Drive: snapshot 1
-  5. remove all homogenized products except the modified key file
-  5. batch re-homogenize all data packages
+  2. get cell range stats from key files to identify cases where cell range references will break
+  3. adjust key files that need cell range adjustment
+  4. batch update key files to version 2 format
+  5. edit each key file
+  6. back up Google Drive: snapshot 1
+  7. remove all homogenized products except the modified key file
+  8. batch re-homogenize all data packages
