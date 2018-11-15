@@ -14,6 +14,7 @@
   + force numerical data types where expected [(see also issue #34)](/lter/lterwg-som/issues/34)
   + future has_experiments exist input in location tab cannot be null
   + control ID in location tab must not be null IF has_experiments exist
+  + [add min and max values to key file](/lter/lterwg-som/issues/51)
 * [modified at timestamp to key file](/lter/lterwg-som/issues/48)
 * [content of key files in a version controlled system](/lter/lterwg-som/issues/49)
 
