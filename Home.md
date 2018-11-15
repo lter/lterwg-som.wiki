@@ -22,6 +22,7 @@
 #### processing notes:
 * add a sleep step before each iteration of touching a google file to help reduce errors
 * take a snapshot of the Google Drive before each batch step (Julien will check with Nick)
+* consider a unique naming system that would facilitate keeping the already homogenized files
 * general workflow:
   1. back up Google Drive: snapshot 0
   2. get cell range stats from key files to identify cases where cell range references will break
