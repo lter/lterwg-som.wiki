@@ -8,6 +8,7 @@
 * [resolve soc vs. c_tot - issue #12](/lter/lterwg-som/issues/12)
 * [date conversion - issue #40](/lter/lterwg-som/issues/40)
 * [experiment and treatment levels to homog output - issues #13](/lter/lterwg-som/issues/13)
+* [alignment needed to locations tab and homog output - issue #8](/lter/lterwg-som/issues/8)
 * elevate quality control:
   + [non-decimal degrees in lat-lon](/lter/lterwg-som/issues/35) [(see also issue #34)](/lter/lterwg-som/issues/34)
   + strings and weird characters [(see also issue #34)](/lter/lterwg-som/issues/34)
