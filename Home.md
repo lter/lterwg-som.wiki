@@ -16,8 +16,8 @@
   + future has_experiments exist input in location tab cannot be null
   + if any exp == true then control ID in location tab must not be null
   + [add min and max values to key file](/lter/lterwg-som/issues/51)
-* ~~[modified at timestamp to key file](/lter/lterwg-som/issues/48)~~ in key file update log
-* [content of key files in a version controlled system](/lter/lterwg-som/issues/49)
+* ~~[modified at timestamp to key file](/lter/lterwg-som/issues/48)~~ DONE (in key file update log)
+* ~~[content of key files in a version controlled system](/lter/lterwg-som/issues/49)~~ captured in Aurora
 
 
 #### processing notes:
