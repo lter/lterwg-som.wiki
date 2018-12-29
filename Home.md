@@ -3,7 +3,7 @@
 ### key file version 2 
 
 #### new features and checks wish list:
-* project id detail in the hmgzd notes [(see also issue #35)](/lter/lterwg-som/issues/35)
+* ~~project id detail in the hmgzd notes [(see also issue #35)](/lter/lterwg-som/issues/35)~~ DONE
 * units for variables such as clay content, which can be decimal fraction or percent fraction
 * [resolve soc vs. c_tot - issue #12](/lter/lterwg-som/issues/12)
 * [date conversion - issue #40](/lter/lterwg-som/issues/40)
